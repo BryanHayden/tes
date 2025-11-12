@@ -1,0 +1,111 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* Navbar Start */
+
+.navbar {
+    width: 100%;
+    height: 10vh;
+    color: white;
+    justify-content:  center;
+    display: flex;
+    background-color: black;    
+}
+.navbar-utama {
+    width: 80%;
+    height: 10vh;
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+}
+.nav-logo {
+    font-size: 25px;
+    margin-top: 18px;
+}
+.navbar-nav {
+    margin-top: 25px;
+}
+.navbar-nav a {
+    font-size: 20px;
+    text-decoration: none;
+    color:white;
+    margin-left: 19px;
+}
+/* Navbar End */
+
+
+/* Home Start */
+
+.Home {
+    width: 100%;
+    height: 90vh;
+    background-color: rgb(193, 193, 193);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.Home-utama {
+    width: 80%;
+    height: 82vh;
+    border: 2px solid red;
+    border-radius: 8px;
+    display: flex;
+}
+.Home-kiri {
+    width: 100%;
+    height: 79.15vh;
+    border: 1px solid black;
+    padding: 20px 0px 0px 20px;
+}
+.Box {
+    width: 45%;
+    height: 65vh;
+    border: 2px solid black;
+    background-color: rgb(156, 156, 156);
+    border-radius: 8px;
+}
+.Home-kiri button {
+    width: 130px;
+    height: 40px;
+    border: none;
+    border-radius: 8px;
+    background-color: black;
+    color: white;
+    margin-top: 20px;
+}
+/* Home End */
+
+/* Responsive Start */
+
+@media (max-width:600px){
+    .nav-logo {
+        font-size: 20px;
+        margin-top: 21.5px;
+    }
+    
+    .navbar-nav a {
+        font-size: 15px;
+    }
+    
+    .Home-utama {
+        flex-wrap: wrap;
+    }
+    .Box {
+        width: 93.8%;
+        height: 40vh;
+    }
+    .navbar, .navbar-utama{
+        height: 6vh;
+    }
+}
+
+
+@media (max-width:427px){
+    .navbar-nav {
+        display: none;
+    }
+}
+/* Responsive End */
+
